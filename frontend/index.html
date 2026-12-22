@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodie - Restaurant Management</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Foodie<span>.</span></div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+            </ul>
+
+            <a href="#order" class="nav-btn">Order Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO FOODIE</p>
+
+            <h1>Delicious Food,<br>Delivered With Love.</h1>
+
+            <p>
+                Fresh ingredients, amazing flavours and unforgettable
+                dining experiences.
+            </p>
+
+            <a href="#menu" class="primary-btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+            <p class="subtitle">OUR MENU</p>
+            <h2>Explore Our Delicious Food</h2>
+            <p>Choose your favourite dishes and place your order.</p>
+        </div>
+
+        <!-- Search -->
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search food items..."
+            >
+        </div>
+
+        <!-- Food Items -->
+        <div class="menu-container" id="menuContainer">
+            <!-- Menu items will be loaded using JavaScript -->
+        </div>
+
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-section" id="order">
+
+        <div class="section-heading">
+            <p class="subtitle">YOUR ORDER</p>
+            <h2>Order Summary</h2>
+        </div>
+
+        <div class="order-container">
+
+            <!-- Cart -->
+            <div class="cart-box">
+                <h3>Your Cart</h3>
+
+                <div id="cartItems">
+                    <p class="empty-message">Your cart is empty.</p>
+                </div>
+
+                <div class="total-box">
+                    <span>Total Amount:</span>
+                    <strong id="totalAmount">₹0.00</strong>
+                </div>
+            </div>
+
+            <!-- Customer Details -->
+            <div class="customer-box">
+                <h3>Customer Details</h3>
+
+                <form id="orderForm" novalidate>
+
+                    <label for="customerName">Full Name</label>
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label for="customerEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="customerEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                    <button type="submit" class="primary-btn">
+                        Place Order
+                    </button>
+
+                </form>
+
+                <div id="orderMessage"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section" id="reservation">
+
+        <div class="section-heading">
+            <p class="subtitle">BOOK YOUR TABLE</p>
+            <h2>Make a Reservation</h2>
+            <p>Reserve your table for a wonderful dining experience.</p>
+        </div>
+
+        <div class="reservation-box">
+
+            <form id="reservationForm" novalidate>
+
+                <label for="reservationName">Customer Name</label>
+                <input
+                    type="text"
+                    id="reservationName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="reservationDate">Reservation Date</label>
+                <input
+                    type="date"
+                    id="reservationDate"
+                    required
+                >
+
+                <label for="reservationTime">Reservation Time</label>
+                <input
+                    type="time"
+                    id="reservationTime"
+                    required
+                >
+
+                <label for="guestCount">Number of Guests</label>
+                <input
+                    type="number"
+                    id="guestCount"
+                    min="1"
+                    max="20"
+                    value="1"
+                    placeholder="Enter number of guests"
+                    required
+                >
+
+                <button type="submit" class="primary-btn">
+                    Reserve Table
+                </button>
+
+            </form>
+
+            <div id="reservationMessage"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Foodie Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
